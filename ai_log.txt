@@ -1,5 +1,7 @@
-gcc -O2 -Wall -Wextra main.c -o main
-printf "0\n1\n2\n10\n100000\n" | ./main
-git add main.c tests.txt ai_log.txt
-git commit -m "Implement sieve, boundary tests, and AI log"
-git push
+# AI利用ログ（この課題でAIを使った場合も使わなかった場合も、正直に書いてください）
+# 下の2行を書き換えて提出します。「#」で始まる行は無視されます。
+# 1行目は「AI使用: あり」または「AI使用: なし」のどちらかにしてください。
+AI使用: あり
+# 2行目は、AIの答え（または自分の答え）が正しいことを、どうやって確かめたか書いてください。
+# 例：境界の値や特殊な入力を自分で入力して、期待どおりの表示になることを確認した。
+gcc -O2 -Wall -Wextra main.c -o main でコンパイルし、0, 1, 2, 10, 100000 を入力して素数個数の一致を確認。
